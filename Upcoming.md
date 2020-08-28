@@ -1,4 +1,4 @@
-New and upcoming features:
+## New and upcoming features:
 
 0. A whole new re-write!
 I looked back on my code, and noticed how bad it looked and crammed it seemed.
