@@ -1,6 +1,6 @@
-## Welcome to the key wiki!
+# Welcome to the key wiki!
 
-# This wiki will help you understand what key is, and help you understand it better!
+### This wiki will help you understand what key is, and help you understand it better!
 
 To learn upcoming features, go to the Upcoming page.
 
