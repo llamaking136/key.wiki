@@ -7,6 +7,6 @@ You can't do that with Python.
 
 Where did I get the name key?
 key pretty much opens the lock to make easy programs for beginners but
-still easy to code with, even being a coding veteran.
+still easy to code with, even if you're a coding veteran.
 
 key also opens my lock to learn more about programming in general.
