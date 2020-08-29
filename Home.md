@@ -5,5 +5,3 @@
 To learn upcoming features, go to the Upcoming page.
 
 To learn the syntax of key, go to the Syntax page.
-
-To learn the history of key, go to the History page.
